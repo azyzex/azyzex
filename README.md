@@ -2,7 +2,7 @@
 
 Second-year Professional Master's student in Network Expertise (network and information systems security) at ISIMa, Tunisia, with a Bachelor's in Computer Engineering earned with high honours. I design, automate and secure infrastructure, then break it on purpose to prove it holds.
 
-**Portfolio:** [azyzex.github.io/AzyzPortfolio](https://azyzex.github.io/AzyzPortfolio/) · **LinkedIn:** [mohamed-aziz-guenni](https://www.linkedin.com/in/mohamed-aziz-guenni/) · **Email:** [azizguenni0@gmail.com](mailto:azizguenni0@gmail.com)
+**Portfolio:** [azyzex.github.io/AzyzPortfolio](https://azyzex.github.io/AzyzPortfolio/) · **LinkedIn:** [mohamed-aziz-guenni](https://www.linkedin.com/in/mohamed-aziz-guenni/) · **Email:** [mohamedazizguenni@gmail.com](mailto:mohamedazizguenni@gmail.com)
 
 ### Infrastructure and security
 
